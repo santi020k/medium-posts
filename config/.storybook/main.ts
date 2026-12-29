@@ -6,7 +6,7 @@ import '@storybook/addon-console';
 const rootDir = path.resolve(__dirname, '../..');
 
 const config: StorybookConfig = {
-  stories: [`${rootDir}/**/*.mdx`, `${rootDir}/**/*.stories.@(js|jsx|mjs|ts|tsx)`],
+  stories: [`${rootDir}/src/**/*.mdx`, `${rootDir}/src/**/*.stories.@(js|jsx|mjs|ts|tsx)`],
   addons: [
     "@storybook/addon-onboarding",
     "@storybook/addon-links",

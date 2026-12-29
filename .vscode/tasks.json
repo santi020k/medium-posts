@@ -3,24 +3,15 @@
   "tasks": [
     {
       "type": "npm",
-      "script": "dev",
-      "runOptions": {
-        "runOn": "folderOpen"
-      }
+      "script": "dev"
     },
     {
       "type": "npm",
-      "script": "test",
-      "runOptions": {
-        "runOn": "folderOpen"
-      }
+      "script": "test"
     },
     {
       "type": "npm",
-      "script": "storybook",
-      "runOptions": {
-        "runOn": "folderOpen"
-      }
+      "script": "storybook"
     }
   ]
 }
